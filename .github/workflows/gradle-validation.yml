@@ -48,7 +48,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Build debug APK
-        run: ./gradlew :app:assembleDebug --no-daemon
+        run: ./gradlew :app:assembleDebug --no-daemon --info --stacktrace
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v7.0.2
