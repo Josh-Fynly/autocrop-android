@@ -1,4 +1,3 @@
-
 pluginManagement {
     repositories {
         google()
@@ -17,3 +16,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AutoCrop"
+
+include(":app")
